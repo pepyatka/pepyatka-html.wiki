@@ -1,15 +1,16 @@
 Setting up your environment
 ---------------------------
 
-Install nodejs
+Requirements:
+  - Node.js
 
 Running the application
 -----------------------
 
-1. Run ```npm install```
-1. Run ```node index.js``` in the first terminal
-1. Run ```jake watch``` in your second terminal
+1. Run `npm install`
+1. Run `npm start`
 1. Open [http://localhost:3333/](http://localhost:3333/)
+1. (for development, run `jake watch`)
 
 Assets
 ------
